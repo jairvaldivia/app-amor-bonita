@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Corazones flotando -->
+  <div class="hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>💓</span>
+    <span>💘</span>
+    <span>❤️</span>
+  </div>
+
+  <div class="container">
+    <h1>💌 Un Detalle Especial Para Ti 💌</h1>
+    <p class="subtitulo">Dime cómo te sientes hoy y recibirás una frase hecha con cariño 💖</p>
+
+    <label for="nombre">🌸 Tu nombre:</label>
+    <input type="text" id="nombre" placeholder="Escribe su nombre">
+
+    <label for="alegria">😊 Nivel de alegría (1 al 10):</label>
+    <input type="number" id="alegria" min="1" max="10" placeholder="Ejemplo: 8">
+
+    <button onclick="mostrarFrase()">Ver mi mensaje especial 💝</button>
+
+    <div id="resultado" class="resultado">
+      Aquí aparecerá una frase bonita para ella ✨
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

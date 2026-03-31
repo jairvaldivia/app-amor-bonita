@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  padding: 20px;
+}
+
+/* Corazones flotando */
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -50px;
+  font-size: 24px;
+  animation: flotar 10s linear infinite;
+  opacity: 0.7;
+}
+
+.hearts span:nth-child(1) { left: 10%; animation-duration: 8s; }
+.hearts span:nth-child(2) { left: 25%; animation-duration: 12s; }
+.hearts span:nth-child(3) { left: 40%; animation-duration: 9s; }
+.hearts span:nth-child(4) { left: 55%; animation-duration: 11s; }
+.hearts span:nth-child(5) { left: 70%; animation-duration: 10s; }
+.hearts span:nth-child(6) { left: 85%; animation-duration: 13s; }
+.hearts span:nth-child(7) { left: 95%; animation-duration: 7s; }
+
+@keyframes flotar {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-110vh) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 500px;
+  padding: 35px 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 10;
+  animation: aparecer 1s ease;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+h1 {
+  color: #d63384;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  color: #6c757d;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #f8bbd0;
+  border-radius: 14px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 8px rgba(214, 51, 132, 0.2);
+}
+
+button {
+  margin-top: 22px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff4d6d, #d63384);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(214, 51, 132, 0.3);
+}
+
+.resultado {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff0f6;
+  border-radius: 18px;
+  color: #880e4f;
+  font-size: 18px;
+  line-height: 1.6;
+  min-height: 100px;
+  border: 2px dashed #f8bbd0;
+  animation: suave 2s infinite alternate;
+}
+
+@keyframes suave {
+  from {
+    box-shadow: 0 0 5px rgba(255, 77, 109, 0.1);
+  }
+  to {
+    box-shadow: 0 0 15px rgba(255, 77, 109, 0.25);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .resultado {
+    font-size: 16px;
+  }
+}
